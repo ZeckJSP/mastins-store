@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mastins Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#111;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+header{
+    background:#181818;
+    border-bottom:2px solid #6b4f3a;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+    color:#c79a6d;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#fff;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#c79a6d;
+}
+
+.banner{
+    min-height:85vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,.75),
+    rgba(0,0,0,.75)),
+    url('https://images.unsplash.com/photo-1542291026-7eec264c27ff');
+
+    background-size:cover;
+    background-position:center;
+}
+
+.banner-content{
+    max-width:800px;
+    padding:20px;
+}
+
+.banner-content h1{
+    font-size:clamp(42px,7vw,80px);
+    margin-bottom:15px;
+}
+
+.banner-content p{
+    font-size:clamp(16px,2vw,22px);
+    color:#d4d4d4;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#6b4f3a;
+    color:#fff;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#7e5d45;
+}
+
+.section-title{
+    text-align:center;
+    margin:70px 0 40px;
+    color:#c79a6d;
+    font-size:clamp(30px,4vw,45px);
+}
+
+.categorias{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:0 8%;
+}
+
+.categoria{
+    background:#1d1d1d;
+    border:1px solid #6b4f3a;
+    padding:35px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.categoria:hover{
+    transform:translateY(-5px);
+    border-color:#c79a6d;
+}
+
+.produtos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    padding:0 8% 80px;
+}
+
+.produto{
+    background:#1d1d1d;
+    border-radius:15px;
+    overflow:hidden;
+    border:1px solid #2d2d2d;
+    transition:.3s;
+}
+
+.produto:hover{
+    transform:translateY(-6px);
+}
+
+.produto img{
+    width:100%;
+    aspect-ratio:1/1;
+    object-fit:cover;
+}
+
+.produto-info{
+    padding:20px;
+}
+
+.produto-info h3{
+    margin-bottom:10px;
+}
+
+.preco{
+    color:#c79a6d;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.comprar{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:none;
+    background:#6b4f3a;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.comprar:hover{
+    background:#7e5d45;
+}
+
+footer{
+    background:#181818;
+    border-top:2px solid #6b4f3a;
+    padding:30px;
+    text-align:center;
+}
+
+footer p{
+    color:#aaa;
+    margin-top:10px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .categorias,
+    .produtos{
+        padding-left:20px;
+        padding-right:20px;
+    }
+
+    .banner{
+        min-height:65vh;
+    }
+
+    .btn{
+        width:100%;
+        max-width:280px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        Mastins Store
+    </div>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="#categorias">Categorias</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+</header>
+
+<section class="banner">
+
+    <div class="banner-content">
+
+        <h1>Mastins Store</h1>
+
+        <p>
+            Mais que tênis. Estilo em cada passo.
+        </p>
+
+        <a href="#produtos" class="btn">
+            Ver Catálogo
+        </a>
+
+    </div>
+
+</section>
+
+<h2 class="section-title" id="categorias">
+Categorias
+</h2>
+
+<section class="categorias">
+
+    <div class="categoria">
+        <h3>Masculino</h3>
+        <p>Tênis esportivos, corrida e casual.</p>
+    </div>
+
+    <div class="categoria">
+        <h3>Feminino</h3>
+        <p>Conforto, moda e desempenho.</p>
+    </div>
+
+    <div class="categoria">
+        <h3>Unissex</h3>
+        <p>Modelos modernos para todos.</p>
+    </div>
+
+    <div class="categoria">
+        <h3>Infantil</h3>
+        <p>Qualidade e conforto para crianças.</p>
+    </div>
+
+</section>
+
+<h2 class="section-title" id="produtos">
+Produtos em Destaque
+</h2>
+
+<section class="produtos">
+
+    <div class="produto">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+        <div class="produto-info">
+            <h3>Urban Black</h3>
+            <p class="preco">R$ 299,90</p>
+            <button class="comprar">Adicionar ao Carrinho</button>
+        </div>
+    </div>
+
+    <div class="produto">
+        <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519">
+        <div class="produto-info">
+            <h3>Runner Pro</h3>
+            <p class="preco">R$ 349,90</p>
+            <button class="comprar">Adicionar ao Carrinho</button>
+        </div>
+    </div>
+
+    <div class="produto">
+        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5">
+        <div class="produto-info">
+            <h3>Street Premium</h3>
+            <p class="preco">R$ 399,90</p>
+            <button class="comprar">Adicionar ao Carrinho</button>
+        </div>
+    </div>
+
+    <div class="produto">
+        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772">
+        <div class="produto-info">
+            <h3>Classic Wood Edition</h3>
+            <p class="preco">R$ 429,90</p>
+            <button class="comprar">Adicionar ao Carrinho</button>
+        </div>
+    </div>
+
+</section>
+
+<footer id="contato">
+
+    <h3>Mastins Store</h3>
+
+    <p>
+        Contato: contato@mastinsstore.com
+    </p>
+
+    <p>
+        © 2026 Todos os direitos reservados
+    </p>
+
+</footer>
+
+</body>
+</html>
